@@ -1,0 +1,304 @@
+/* Reset & Dasar */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1e293b;
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* SECTION 1: NAVBAR */
+.navbar {
+    background-color: #1d4ed8;
+    color: #ffffff;
+    padding: 16px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.12);
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.brand {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+}
+
+.nav-links a {
+    color: #e0e7ff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* SECTION 2: HERO (JUDUL DI KIRI, GAMBAR DI KANAN) */
+.hero {
+    background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+    padding: 56px 0;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 36px;
+    align-items: center;
+}
+
+.hero-text h1 {
+    font-size: 32px;
+    color: #0f172a;
+    margin-bottom: 14px;
+    line-height: 1.25;
+}
+
+.hero-text p {
+    color: #475569;
+    font-size: 16px;
+    margin-bottom: 24px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 11px 22px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 340px;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 4px solid #ffffff;
+    box-shadow: 0 10px 24px rgba(29, 78, 216, 0.16);
+}
+
+/* SECTION UMUM */
+.section {
+    padding: 64px 0;
+}
+
+.section-alt {
+    background-color: #f8fafc;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.section-header h2 {
+    font-size: 28px;
+    color: #1e3a8a;
+    margin-bottom: 6px;
+}
+
+.section-header p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+/* SECTION 3: BIODATA 6 BOX (CSS GRID) */
+.biodata-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.biodata-card {
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-top: 4px solid #2563eb;
+    border-radius: 8px;
+    padding: 18px 16px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.biodata-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+}
+
+.biodata-label {
+    font-weight: bold;
+    font-size: 14px;
+    color: #1e40af;
+}
+
+.biodata-value {
+    font-size: 14px;
+    color: #334155;
+    word-break: break-word;
+}
+
+/* SECTION 4: PORTOFOLIO (CSS GRID) */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.portfolio-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(15, 23, 42, 0.1);
+}
+
+.portfolio-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.portfolio-body {
+    padding: 16px;
+    text-align: center;
+}
+
+.portfolio-body h3 {
+    font-size: 17px;
+    color: #0f172a;
+    margin-bottom: 6px;
+}
+
+.portfolio-body p {
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #1d4ed8;
+    color: #ffffff;
+    text-align: center;
+    padding: 18px 0;
+    font-size: 14px;
+}
+
+/* =========================================
+   RESPONSIVE MEDIA QUERIES
+   ========================================= */
+
+/* TABLET (<= 900px) */
+@media (max-width: 900px) {
+    .hero-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+    }
+
+    .hero-text h1 {
+        font-size: 26px;
+    }
+
+    .biodata-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE (<= 600px) */
+@media (max-width: 600px) {
+    .nav-content {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-links {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 40px 0;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-image {
+        order: -1;
+    }
+
+    .hero-image img {
+        max-width: 240px;
+    }
+
+    .section {
+        padding: 48px 0;
+    }
+
+    .biodata-grid,
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+}
