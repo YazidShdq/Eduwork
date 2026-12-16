@@ -1,0 +1,303 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.bg-soft {
+    background-color: #f8fafc;
+}
+
+.text-accent {
+    color: #fb923c;
+}
+
+.text-indigo {
+    color: #3730a3;
+}
+
+.text-teal {
+    color: #0f766e;
+}
+
+.text-amber {
+    color: #b45309;
+}
+
+.text-rose {
+    color: #be123c;
+}
+
+.text-emerald {
+    color: #047857;
+}
+
+.bg-indigo-subtle {
+    background-color: #e0e7ff;
+}
+
+.bg-teal-subtle {
+    background-color: #ccfbf1;
+}
+
+.bg-amber-subtle {
+    background-color: #fef3c7;
+}
+
+/* Navbar */
+.custom-navbar {
+    background: linear-gradient(90deg, #1e1b4b 0%, #312e81 55%, #1d4ed8 100%);
+    box-shadow: 0 4px 14px rgba(30, 27, 75, 0.18);
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #eef2ff 0%, #f0fdfa 55%, #fff7ed 100%);
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.role-badge {
+    background-color: #e0e7ff;
+    color: #3730a3;
+    font-weight: 600;
+    padding: 7px 14px;
+    border-radius: 999px;
+}
+
+.hero-title {
+    color: #1e1b4b;
+    line-height: 1.25;
+}
+
+.btn-accent {
+    background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+    color: #ffffff;
+    border: none;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(234, 88, 12, 0.25);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+}
+
+.btn-accent:hover {
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(234, 88, 12, 0.35);
+}
+
+.btn-outline-indigo {
+    color: #3730a3;
+    border: 1.5px solid #3730a3;
+    font-weight: 600;
+    background-color: #ffffff;
+    transition: all 0.2s ease;
+}
+
+.btn-outline-indigo:hover {
+    background-color: #3730a3;
+    color: #ffffff;
+}
+
+.hero-img-frame {
+    padding: 8px;
+    background: linear-gradient(135deg, #4f46e5, #f97316);
+    border-radius: 18px;
+    box-shadow: 0 12px 28px rgba(30, 27, 75, 0.16);
+}
+
+.hero-photo {
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+/* Section Heading */
+.section-tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #ea580c;
+    background-color: #ffedd5;
+    padding: 4px 12px;
+    border-radius: 999px;
+}
+
+.section-heading {
+    color: #1e1b4b;
+}
+
+/* Biodata 6 Box */
+.biodata-box {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 22px 16px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.biodata-box:hover {
+    transform: translateY(-4px);
+    border-color: #a5b4fc;
+    box-shadow: 0 10px 22px rgba(49, 46, 129, 0.1);
+}
+
+.icon-circle {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.icon-indigo {
+    background-color: #e0e7ff;
+    color: #3730a3;
+}
+
+.icon-amber {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+
+.icon-teal {
+    background-color: #ccfbf1;
+    color: #0f766e;
+}
+
+.icon-rose {
+    background-color: #ffe4e6;
+    color: #be123c;
+}
+
+.icon-violet {
+    background-color: #ede9fe;
+    color: #6d28d9;
+}
+
+.icon-emerald {
+    background-color: #d1fae5;
+    color: #047857;
+}
+
+.biodata-title {
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 4px;
+}
+
+.biodata-desc {
+    font-size: 14px;
+    color: #475569;
+    word-break: break-word;
+}
+
+/* Portofolio */
+.portfolio-section {
+    background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
+    border-top: 1px solid #e2e8f0;
+}
+
+.portfolio-card {
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 26px rgba(15, 23, 42, 0.12);
+}
+
+.portfolio-img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Modal & Footer */
+.modal-header-indigo {
+    background: linear-gradient(90deg, #1e1b4b 0%, #3730a3 100%);
+}
+
+.custom-footer {
+    background: linear-gradient(90deg, #1e1b4b 0%, #312e81 100%);
+}
+
+/* Penyesuaian layar kecil */
+@media (max-width: 576px) {
+    .hero-photo {
+        max-height: 250px;
+    }
+
+    .biodata-box {
+        padding: 18px 14px;
+    }
+}
+
+/* Tambahan Warna Ikon Skill */
+.icon-sky {
+    background-color: #e0f2fe;
+    color: #0369a1;
+}
+
+/* Section Skills */
+.skills-section {
+    background-color: #ffffff;
+    border-top: 1px solid #e2e8f0;
+}
+
+.skill-card {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 20px 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-4px);
+    border-color: #93c5fd;
+    background-color: #ffffff;
+    box-shadow: 0 10px 20px rgba(30, 27, 75, 0.08);
+}
+
+/* Ikon Sosial Bulat di Footer */
+.social-icon-btn {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    color: #ffffff;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+}
+
+.social-icon-btn:hover {
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+}
+
+.linkedin-btn {
+    background-color: #0a66c2;
+}
+
+.linkedin-btn:hover {
+    background-color: #004182;
+}
+
+.github-btn {
+    background-color: #181717;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.github-btn:hover {
+    background-color: #0f0f0f;
+}
